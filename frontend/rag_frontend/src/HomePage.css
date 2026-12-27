@@ -1,0 +1,80 @@
+﻿.home-page {
+  --home-bg: #eaf1fb;
+  --home-card: #fff;
+  --home-text: #1b2233;
+  --home-muted: #5b6577;
+  --home-line: #c3cede;
+  min-height: 100vh;
+  background: var(--home-bg);
+  color: var(--home-text);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .home-page {
+    --home-bg: #10151f;
+    --home-card: #19202d;
+    --home-text: #e8edf5;
+    --home-muted: #a3adbf;
+    --home-line: #39455a;
+    color-scheme: dark;
+  }
+}
+
+.home-nav, .home-hero { background: #1f3864; color: #fff; }
+.home-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 6%;
+}
+.home-nav a { color: #fff; }
+.home-hero { text-align: center; padding: 64px 6% 72px; }
+.home-hero h1 {
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  line-height: 1.2;
+  max-width: 720px;
+  margin: 0 auto 16px;
+}
+.home-hero p { max-width: 560px; margin: 0 auto 28px; color: #d5def0; }
+.home-button {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 6px;
+  background: #fff;
+  color: #1f3864;
+  font-weight: 600;
+  text-decoration: none;
+}
+.home-button:hover { background: #e3edff; }
+.home-main { max-width: 900px; margin: 0 auto; padding: 48px 20px; }
+.home-main h2 { text-align: center; margin: 0 0 24px; }
+.steps-list {
+  list-style-position: inside;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 16px;
+  padding: 0;
+  margin: 0;
+}
+.steps-list li {
+  background: var(--home-card);
+  border: 1px solid var(--home-line);
+  border-radius: 10px;
+  padding: 22px;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+.steps-list li p { font-weight: 400; font-size: .95rem; color: var(--home-muted); margin: 8px 0 0; }
+.home-footer { text-align: center; padding: 24px; color: var(--home-muted); font-size: .9rem; }
+.home-page a:focus-visible { outline: 3px solid #5a9fdc; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .home-hero { padding: 40px 20px 44px; }
+  .home-main { padding: 32px 20px; }
+}
+
+
+
